@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buy Robux</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ROBUX STORE</div>
+    <div class="balance-badge">Balance: <span id="userBalance">0</span> R$</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Buy Robux Packages</h1>
+      <p>Choose a package to add Robux or send balance to a username.</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <div class="amount">400 R$</div>
+        <div class="price">$4.99</div>
+        <button onclick="addBalance(400)">Buy Now</button>
+      </div>
+      <div class="card featured">
+        <div class="tag">POPULAR</div>
+        <div class="amount">800 R$</div>
+        <div class="price">$9.99</div>
+        <button onclick="addBalance(800)">Buy Now</button>
+      </div>
+      <div class="card">
+        <div class="amount">1,700 R$</div>
+        <div class="price">$19.99</div>
+        <button onclick="addBalance(1700)">Buy Now</button>
+      </div>
+      <div class="card">
+        <div class="amount">4,500 R$</div>
+        <div class="price">$49.99</div>
+        <button onclick="addBalance(4500)">Buy Now</button>
+      </div>
+    </section>
+
+    <section class="transfer-box">
+      <h2>Send Robux</h2>
+      <div class="form-row">
+        <input type="text" id="recipientUser" placeholder="Username" />
+        <input type="number" id="sendAmount" placeholder="Amount (R$)" min="1" />
+        <button onclick="sendBalance()">Send</button>
+      </div>
+      <p id="statusMsg" class="status-msg"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+          </html>
+        
